@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Midnight Watch — Tulsa Release Tracker",
-    "generated_at": "2026-12-26T14:09:14-06:00",
+    "generated_at": "2026-12-26T18:04:48-06:00",
     "timezone": "America/Chicago",
     "availability_scan": "every 30 minutes",
     "appearance_scan": "daily",
@@ -582,7 +582,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:38-06:00",
+      "last_verified": "2026-12-26T17:53:40-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -612,7 +612,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:38-06:00",
+      "last_verified": "2026-12-26T17:53:41-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -642,7 +642,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:39-06:00",
+      "last_verified": "2026-12-26T17:53:41-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -672,7 +672,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:39-06:00",
+      "last_verified": "2026-12-26T17:53:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -702,7 +702,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:39-06:00",
+      "last_verified": "2026-12-26T17:53:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -732,7 +732,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:40-06:00",
+      "last_verified": "2026-12-26T17:53:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -762,7 +762,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:40-06:00",
+      "last_verified": "2026-12-26T17:53:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -792,7 +792,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:40-06:00",
+      "last_verified": "2026-12-26T17:53:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -822,7 +822,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:41-06:00",
+      "last_verified": "2026-12-26T17:53:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -852,7 +852,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:41-06:00",
+      "last_verified": "2026-12-26T17:53:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -882,7 +882,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:41-06:00",
+      "last_verified": "2026-12-26T17:53:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -912,7 +912,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:41-06:00",
+      "last_verified": "2026-12-26T17:53:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -942,7 +942,7 @@
       "signed_by": null,
       "printing": "Eighth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:42-06:00",
+      "last_verified": "2026-12-26T17:53:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -972,7 +972,7 @@
       "signed_by": null,
       "printing": "Eleventh",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:42-06:00",
+      "last_verified": "2026-12-26T17:53:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1002,7 +1002,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:42-06:00",
+      "last_verified": "2026-12-26T17:53:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1032,7 +1032,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:43-06:00",
+      "last_verified": "2026-12-26T17:53:47-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1062,7 +1062,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:43-06:00",
+      "last_verified": "2026-12-26T17:53:47-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1092,7 +1092,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:43-06:00",
+      "last_verified": "2026-12-26T17:53:48-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1122,7 +1122,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:43-06:00",
+      "last_verified": "2026-12-26T17:53:48-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1152,7 +1152,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:44-06:00",
+      "last_verified": "2026-12-26T17:53:48-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1182,7 +1182,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:44-06:00",
+      "last_verified": "2026-12-26T17:53:49-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1212,7 +1212,7 @@
       "signed_by": null,
       "printing": "Ninth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:44-06:00",
+      "last_verified": "2026-12-26T17:53:49-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1242,7 +1242,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:44-06:00",
+      "last_verified": "2026-12-26T17:53:49-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1272,7 +1272,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:45-06:00",
+      "last_verified": "2026-12-26T17:53:50-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1302,7 +1302,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:45-06:00",
+      "last_verified": "2026-12-26T17:53:50-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1332,7 +1332,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:45-06:00",
+      "last_verified": "2026-12-26T17:53:51-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1362,7 +1362,7 @@
       "signed_by": null,
       "printing": "Seventh",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:46-06:00",
+      "last_verified": "2026-12-26T17:53:51-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1392,7 +1392,7 @@
       "signed_by": null,
       "printing": "Seventh",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:46-06:00",
+      "last_verified": "2026-12-26T17:53:51-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1422,7 +1422,7 @@
       "signed_by": null,
       "printing": "Seventh",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:27-06:00",
+      "last_verified": "2026-12-26T17:39:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1452,7 +1452,7 @@
       "signed_by": null,
       "printing": "Sixth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:27-06:00",
+      "last_verified": "2026-12-26T17:39:02-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1482,7 +1482,7 @@
       "signed_by": null,
       "printing": "Sixth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:28-06:00",
+      "last_verified": "2026-12-26T17:39:02-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1512,7 +1512,7 @@
       "signed_by": null,
       "printing": "Sixth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:39-06:00",
+      "last_verified": "2026-12-26T17:39:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1542,7 +1542,7 @@
       "signed_by": null,
       "printing": "Tenth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:39-06:00",
+      "last_verified": "2026-12-26T17:39:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1572,7 +1572,7 @@
       "signed_by": null,
       "printing": "Tenth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:40-06:00",
+      "last_verified": "2026-12-26T17:39:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1602,7 +1602,7 @@
       "signed_by": null,
       "printing": "Tenth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:40-06:00",
+      "last_verified": "2026-12-26T17:39:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1632,7 +1632,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:41-06:00",
+      "last_verified": "2026-12-26T17:39:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1662,7 +1662,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:42-06:00",
+      "last_verified": "2026-12-26T17:39:17-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1692,7 +1692,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:52-06:00",
+      "last_verified": "2026-12-26T17:39:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1722,7 +1722,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:53-06:00",
+      "last_verified": "2026-12-26T17:39:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1752,7 +1752,7 @@
       "signed_by": null,
       "printing": "Twelfth",
       "status": "available",
-      "last_verified": "2026-12-26T13:43:54-06:00",
+      "last_verified": "2026-12-26T17:39:29-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -1782,7 +1782,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:54-06:00",
+      "last_verified": "2026-12-26T17:39:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1812,7 +1812,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:55-06:00",
+      "last_verified": "2026-12-26T17:39:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-aint-no-grave-tp-cvr-a-jorge-corona.jpg",
       "preorder": "closed"
@@ -1843,7 +1843,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:43:56-06:00",
+      "last_verified": "2026-12-26T17:39:32-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-alligator-loki-1-skottie-young-variant.jpg",
       "preorder": "closed"
@@ -1874,7 +1874,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:06-06:00",
+      "last_verified": "2026-12-26T17:39:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1904,7 +1904,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:07-06:00",
+      "last_verified": "2026-12-26T17:39:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1934,7 +1934,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:08-06:00",
+      "last_verified": "2026-12-26T17:39:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1964,7 +1964,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:08-06:00",
+      "last_verified": "2026-12-26T17:39:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -1994,7 +1994,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:09-06:00",
+      "last_verified": "2026-12-26T17:39:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2024,7 +2024,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:09-06:00",
+      "last_verified": "2026-12-26T17:39:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2054,7 +2054,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:20-06:00",
+      "last_verified": "2026-12-26T17:39:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2084,7 +2084,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:21-06:00",
+      "last_verified": "2026-12-26T17:39:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2114,7 +2114,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:22-06:00",
+      "last_verified": "2026-12-26T17:39:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2144,7 +2144,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:22-06:00",
+      "last_verified": "2026-12-26T17:40:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2174,7 +2174,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:23-06:00",
+      "last_verified": "2026-12-26T17:40:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2204,7 +2204,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:23-06:00",
+      "last_verified": "2026-12-26T17:40:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2234,7 +2234,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:34-06:00",
+      "last_verified": "2026-12-26T17:40:02-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2264,7 +2264,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:35-06:00",
+      "last_verified": "2026-12-26T17:40:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2294,7 +2294,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:36-06:00",
+      "last_verified": "2026-12-26T17:40:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2324,7 +2324,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:36-06:00",
+      "last_verified": "2026-12-26T17:40:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2354,7 +2354,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:37-06:00",
+      "last_verified": "2026-12-26T17:40:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2384,7 +2384,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:37-06:00",
+      "last_verified": "2026-12-26T17:40:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2414,7 +2414,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:38-06:00",
+      "last_verified": "2026-12-26T17:40:17-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2444,7 +2444,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:49-06:00",
+      "last_verified": "2026-12-26T17:40:17-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2474,7 +2474,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:50-06:00",
+      "last_verified": "2026-12-26T17:40:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2504,7 +2504,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:50-06:00",
+      "last_verified": "2026-12-26T17:40:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2534,7 +2534,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:51-06:00",
+      "last_verified": "2026-12-26T17:40:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2564,7 +2564,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:51-06:00",
+      "last_verified": "2026-12-26T17:40:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2594,7 +2594,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:44:52-06:00",
+      "last_verified": "2026-12-26T17:40:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2624,7 +2624,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:03-06:00",
+      "last_verified": "2026-12-26T17:40:32-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2654,7 +2654,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:03-06:00",
+      "last_verified": "2026-12-26T17:40:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2684,7 +2684,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:04-06:00",
+      "last_verified": "2026-12-26T17:40:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2714,7 +2714,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:04-06:00",
+      "last_verified": "2026-12-26T17:40:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2744,7 +2744,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "available",
-      "last_verified": "2026-12-26T13:45:05-06:00",
+      "last_verified": "2026-12-26T17:40:45-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -2774,7 +2774,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "available",
-      "last_verified": "2026-12-26T13:45:06-06:00",
+      "last_verified": "2026-12-26T17:40:46-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -2804,7 +2804,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:16-06:00",
+      "last_verified": "2026-12-26T17:40:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2834,7 +2834,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:17-06:00",
+      "last_verified": "2026-12-26T17:40:47-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2864,7 +2864,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:17-06:00",
+      "last_verified": "2026-12-26T17:40:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2894,7 +2894,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:18-06:00",
+      "last_verified": "2026-12-26T17:40:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2924,7 +2924,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:19-06:00",
+      "last_verified": "2026-12-26T17:40:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2954,7 +2954,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:29-06:00",
+      "last_verified": "2026-12-26T17:41:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -2984,7 +2984,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:30-06:00",
+      "last_verified": "2026-12-26T17:41:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3014,7 +3014,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:31-06:00",
+      "last_verified": "2026-12-26T17:41:02-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3044,7 +3044,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:31-06:00",
+      "last_verified": "2026-12-26T17:41:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3074,7 +3074,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:32-06:00",
+      "last_verified": "2026-12-26T17:41:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3104,7 +3104,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:32-06:00",
+      "last_verified": "2026-12-26T17:41:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3134,7 +3134,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:43-06:00",
+      "last_verified": "2026-12-26T17:41:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3164,7 +3164,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:44-06:00",
+      "last_verified": "2026-12-26T17:41:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3194,7 +3194,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:44-06:00",
+      "last_verified": "2026-12-26T17:41:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3224,7 +3224,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:45-06:00",
+      "last_verified": "2026-12-26T17:41:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3254,7 +3254,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:45-06:00",
+      "last_verified": "2026-12-26T17:41:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3284,7 +3284,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:56-06:00",
+      "last_verified": "2026-12-26T17:41:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3314,7 +3314,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:57-06:00",
+      "last_verified": "2026-12-26T17:41:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3344,7 +3344,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:57-06:00",
+      "last_verified": "2026-12-26T17:41:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3374,7 +3374,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:45:58-06:00",
+      "last_verified": "2026-12-26T17:41:31-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -3404,7 +3404,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:58-06:00",
+      "last_verified": "2026-12-26T17:41:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3434,7 +3434,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:45:59-06:00",
+      "last_verified": "2026-12-26T17:41:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3464,7 +3464,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:10-06:00",
+      "last_verified": "2026-12-26T17:41:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3494,7 +3494,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:10-06:00",
+      "last_verified": "2026-12-26T17:41:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3524,7 +3524,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "available",
-      "last_verified": "2026-12-26T13:46:11-06:00",
+      "last_verified": "2026-12-26T17:41:44-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -3554,7 +3554,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:11-06:00",
+      "last_verified": "2026-12-26T17:41:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3584,7 +3584,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:12-06:00",
+      "last_verified": "2026-12-26T17:41:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3614,7 +3614,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:13-06:00",
+      "last_verified": "2026-12-26T17:41:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3644,7 +3644,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:23-06:00",
+      "last_verified": "2026-12-26T17:41:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3674,7 +3674,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:24-06:00",
+      "last_verified": "2026-12-26T17:41:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3704,7 +3704,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:25-06:00",
+      "last_verified": "2026-12-26T17:41:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3734,7 +3734,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:25-06:00",
+      "last_verified": "2026-12-26T17:41:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3764,7 +3764,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:26-06:00",
+      "last_verified": "2026-12-26T17:42:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3794,7 +3794,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:26-06:00",
+      "last_verified": "2026-12-26T17:42:11-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3824,7 +3824,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:27-06:00",
+      "last_verified": "2026-12-26T17:42:12-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3854,7 +3854,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "available",
-      "last_verified": "2026-12-26T13:46:37-06:00",
+      "last_verified": "2026-12-26T17:42:12-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -3884,7 +3884,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:38-06:00",
+      "last_verified": "2026-12-26T17:42:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3914,7 +3914,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:39-06:00",
+      "last_verified": "2026-12-26T17:42:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3944,7 +3944,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:39-06:00",
+      "last_verified": "2026-12-26T17:42:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -3974,7 +3974,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:40-06:00",
+      "last_verified": "2026-12-26T17:42:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4004,7 +4004,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:41-06:00",
+      "last_verified": "2026-12-26T17:42:26-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4034,7 +4034,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:41-06:00",
+      "last_verified": "2026-12-26T17:42:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4064,7 +4064,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:52-06:00",
+      "last_verified": "2026-12-26T17:42:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4094,7 +4094,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:52-06:00",
+      "last_verified": "2026-12-26T17:42:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4124,7 +4124,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:53-06:00",
+      "last_verified": "2026-12-26T17:42:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4154,7 +4154,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:53-06:00",
+      "last_verified": "2026-12-26T17:42:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4184,7 +4184,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:54-06:00",
+      "last_verified": "2026-12-26T17:42:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4214,7 +4214,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:55-06:00",
+      "last_verified": "2026-12-26T17:42:41-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4244,7 +4244,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:46:55-06:00",
+      "last_verified": "2026-12-26T17:42:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4274,7 +4274,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:06-06:00",
+      "last_verified": "2026-12-26T17:42:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4304,7 +4304,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:47:06-06:00",
+      "last_verified": "2026-12-26T17:42:43-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -4334,7 +4334,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:07-06:00",
+      "last_verified": "2026-12-26T17:42:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4364,7 +4364,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:08-06:00",
+      "last_verified": "2026-12-26T17:42:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4394,7 +4394,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:08-06:00",
+      "last_verified": "2026-12-26T17:42:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4424,7 +4424,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:47:09-06:00",
+      "last_verified": "2026-12-26T17:42:46-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -4454,7 +4454,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:20-06:00",
+      "last_verified": "2026-12-26T17:42:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4484,7 +4484,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:20-06:00",
+      "last_verified": "2026-12-26T17:42:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4514,7 +4514,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:21-06:00",
+      "last_verified": "2026-12-26T17:42:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4544,7 +4544,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:21-06:00",
+      "last_verified": "2026-12-26T17:42:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4574,7 +4574,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:22-06:00",
+      "last_verified": "2026-12-26T17:43:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4604,7 +4604,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:47:23-06:00",
+      "last_verified": "2026-12-26T17:43:00-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -4634,7 +4634,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:33-06:00",
+      "last_verified": "2026-12-26T17:43:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4664,7 +4664,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:34-06:00",
+      "last_verified": "2026-12-26T17:43:12-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4694,7 +4694,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:35-06:00",
+      "last_verified": "2026-12-26T17:43:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4724,7 +4724,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:35-06:00",
+      "last_verified": "2026-12-26T17:43:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4754,7 +4754,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:36-06:00",
+      "last_verified": "2026-12-26T17:43:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4784,7 +4784,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:47:36-06:00",
+      "last_verified": "2026-12-26T17:43:15-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -4814,7 +4814,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:47-06:00",
+      "last_verified": "2026-12-26T17:43:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4844,7 +4844,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:48-06:00",
+      "last_verified": "2026-12-26T17:43:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4874,7 +4874,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:48-06:00",
+      "last_verified": "2026-12-26T17:43:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4904,7 +4904,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:49-06:00",
+      "last_verified": "2026-12-26T17:43:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4934,7 +4934,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:49-06:00",
+      "last_verified": "2026-12-26T17:43:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4964,7 +4964,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:47:50-06:00",
+      "last_verified": "2026-12-26T17:43:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -4994,7 +4994,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:00-06:00",
+      "last_verified": "2026-12-26T17:43:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5024,7 +5024,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:01-06:00",
+      "last_verified": "2026-12-26T17:43:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5054,7 +5054,7 @@
       "signed_by": null,
       "printing": "Eighth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:02-06:00",
+      "last_verified": "2026-12-26T17:43:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5084,7 +5084,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:02-06:00",
+      "last_verified": "2026-12-26T17:43:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5114,7 +5114,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:03-06:00",
+      "last_verified": "2026-12-26T17:43:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5144,7 +5144,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:03-06:00",
+      "last_verified": "2026-12-26T17:43:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5174,7 +5174,7 @@
       "signed_by": null,
       "printing": "Ninth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:14-06:00",
+      "last_verified": "2026-12-26T17:43:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5204,7 +5204,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:15-06:00",
+      "last_verified": "2026-12-26T17:43:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5234,7 +5234,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:15-06:00",
+      "last_verified": "2026-12-26T17:43:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5264,7 +5264,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:16-06:00",
+      "last_verified": "2026-12-26T17:43:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5294,7 +5294,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:17-06:00",
+      "last_verified": "2026-12-26T17:43:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5324,7 +5324,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:27-06:00",
+      "last_verified": "2026-12-26T17:43:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5354,7 +5354,7 @@
       "signed_by": null,
       "printing": "Seventh",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:28-06:00",
+      "last_verified": "2026-12-26T17:43:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5384,7 +5384,7 @@
       "signed_by": null,
       "printing": "Sixth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:29-06:00",
+      "last_verified": "2026-12-26T17:43:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5414,7 +5414,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:30-06:00",
+      "last_verified": "2026-12-26T17:44:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5444,7 +5444,7 @@
       "signed_by": null,
       "printing": "1St",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:30-06:00",
+      "last_verified": "2026-12-26T17:44:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5474,7 +5474,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "available",
-      "last_verified": "2026-12-26T13:48:31-06:00",
+      "last_verified": "2026-12-26T17:44:01-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -5504,7 +5504,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:42-06:00",
+      "last_verified": "2026-12-26T17:44:12-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5534,7 +5534,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:42-06:00",
+      "last_verified": "2026-12-26T17:44:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5564,7 +5564,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:43-06:00",
+      "last_verified": "2026-12-26T17:44:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5594,7 +5594,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:48:43-06:00",
+      "last_verified": "2026-12-26T17:44:15-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -5624,7 +5624,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:44-06:00",
+      "last_verified": "2026-12-26T17:44:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5654,7 +5654,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:45-06:00",
+      "last_verified": "2026-12-26T17:44:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5684,7 +5684,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:48:55-06:00",
+      "last_verified": "2026-12-26T17:44:17-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -5714,7 +5714,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:56-06:00",
+      "last_verified": "2026-12-26T17:44:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5744,7 +5744,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "available",
-      "last_verified": "2026-12-26T13:48:57-06:00",
+      "last_verified": "2026-12-26T17:44:28-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -5774,7 +5774,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:57-06:00",
+      "last_verified": "2026-12-26T17:44:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5804,7 +5804,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:48:58-06:00",
+      "last_verified": "2026-12-26T17:44:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5834,7 +5834,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:09-06:00",
+      "last_verified": "2026-12-26T17:44:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5864,7 +5864,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:09-06:00",
+      "last_verified": "2026-12-26T17:44:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5894,7 +5894,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:10-06:00",
+      "last_verified": "2026-12-26T17:44:32-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -5924,7 +5924,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:10-06:00",
+      "last_verified": "2026-12-26T17:44:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -5954,7 +5954,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:49:11-06:00",
+      "last_verified": "2026-12-26T17:44:43-06:00",
       "evidence": "Contradictory signals (js_available=False, button='Add to cart', disabled=False)",
       "preorder": "n/a"
     },
@@ -5984,7 +5984,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:12-06:00",
+      "last_verified": "2026-12-26T17:44:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6014,7 +6014,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:23-06:00",
+      "last_verified": "2026-12-26T17:44:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6044,7 +6044,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:23-06:00",
+      "last_verified": "2026-12-26T17:44:46-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6074,7 +6074,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:24-06:00",
+      "last_verified": "2026-12-26T17:44:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6104,7 +6104,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:24-06:00",
+      "last_verified": "2026-12-26T17:44:47-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6134,7 +6134,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:25-06:00",
+      "last_verified": "2026-12-26T17:44:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6164,7 +6164,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:26-06:00",
+      "last_verified": "2026-12-26T17:44:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6194,7 +6194,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:26-06:00",
+      "last_verified": "2026-12-26T17:44:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6224,7 +6224,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:37-06:00",
+      "last_verified": "2026-12-26T17:45:00-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6254,7 +6254,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:37-06:00",
+      "last_verified": "2026-12-26T17:45:01-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6284,7 +6284,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:38-06:00",
+      "last_verified": "2026-12-26T17:45:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6314,7 +6314,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:39-06:00",
+      "last_verified": "2026-12-26T17:45:02-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6344,7 +6344,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:40-06:00",
+      "last_verified": "2026-12-26T17:45:13-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6374,7 +6374,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:40-06:00",
+      "last_verified": "2026-12-26T17:45:14-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6404,7 +6404,7 @@
       "signed_by": "Jock",
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:41-06:00",
+      "last_verified": "2026-12-26T17:45:14-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6434,7 +6434,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:52-06:00",
+      "last_verified": "2026-12-26T17:45:15-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6464,7 +6464,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:52-06:00",
+      "last_verified": "2026-12-26T17:45:16-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6494,7 +6494,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:53-06:00",
+      "last_verified": "2026-12-26T17:45:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6524,7 +6524,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:49:53-06:00",
+      "last_verified": "2026-12-26T17:45:17-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6554,7 +6554,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:54-06:00",
+      "last_verified": "2026-12-26T17:45:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6584,7 +6584,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:55-06:00",
+      "last_verified": "2026-12-26T17:45:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6614,7 +6614,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:49:55-06:00",
+      "last_verified": "2026-12-26T17:45:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6644,7 +6644,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:06-06:00",
+      "last_verified": "2026-12-26T17:45:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6674,7 +6674,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:07-06:00",
+      "last_verified": "2026-12-26T17:45:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6704,7 +6704,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:07-06:00",
+      "last_verified": "2026-12-26T17:45:32-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6734,7 +6734,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:50:08-06:00",
+      "last_verified": "2026-12-26T17:45:32-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -6764,7 +6764,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:08-06:00",
+      "last_verified": "2026-12-26T17:45:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6794,7 +6794,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:09-06:00",
+      "last_verified": "2026-12-26T17:45:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6824,7 +6824,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:20-06:00",
+      "last_verified": "2026-12-26T17:45:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6854,7 +6854,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:20-06:00",
+      "last_verified": "2026-12-26T17:45:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6884,7 +6884,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:21-06:00",
+      "last_verified": "2026-12-26T17:45:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6914,7 +6914,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:21-06:00",
+      "last_verified": "2026-12-26T17:45:47-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6944,7 +6944,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:22-06:00",
+      "last_verified": "2026-12-26T17:45:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -6974,7 +6974,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:23-06:00",
+      "last_verified": "2026-12-26T17:45:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7004,7 +7004,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:33-06:00",
+      "last_verified": "2026-12-26T17:45:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7034,7 +7034,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:34-06:00",
+      "last_verified": "2026-12-26T17:46:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7064,7 +7064,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:34-06:00",
+      "last_verified": "2026-12-26T17:46:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7094,7 +7094,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:50:35-06:00",
+      "last_verified": "2026-12-26T17:46:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7124,7 +7124,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:50:36-06:00",
+      "last_verified": "2026-12-26T17:46:12-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7154,7 +7154,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:50:36-06:00",
+      "last_verified": "2026-12-26T17:46:13-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7184,7 +7184,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:50:37-06:00",
+      "last_verified": "2026-12-26T17:46:14-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7214,7 +7214,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:50:47-06:00",
+      "last_verified": "2026-12-26T17:46:14-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7244,7 +7244,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:50:48-06:00",
+      "last_verified": "2026-12-26T17:46:15-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7274,7 +7274,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:50:49-06:00",
+      "last_verified": "2026-12-26T17:46:16-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7304,7 +7304,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:50:49-06:00",
+      "last_verified": "2026-12-26T17:46:27-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7334,7 +7334,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:50:50-06:00",
+      "last_verified": "2026-12-26T17:46:28-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7364,7 +7364,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:50:50-06:00",
+      "last_verified": "2026-12-26T17:46:28-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7394,7 +7394,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:51:01-06:00",
+      "last_verified": "2026-12-26T17:46:29-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7424,7 +7424,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:51:02-06:00",
+      "last_verified": "2026-12-26T17:46:30-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7454,7 +7454,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T13:51:02-06:00",
+      "last_verified": "2026-12-26T17:46:30-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -7484,7 +7484,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:03-06:00",
+      "last_verified": "2026-12-26T17:46:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7514,7 +7514,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:03-06:00",
+      "last_verified": "2026-12-26T17:46:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7544,7 +7544,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:04-06:00",
+      "last_verified": "2026-12-26T17:46:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7574,7 +7574,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:15-06:00",
+      "last_verified": "2026-12-26T17:46:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7604,7 +7604,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:15-06:00",
+      "last_verified": "2026-12-26T17:46:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7634,7 +7634,7 @@
       "signed_by": null,
       "printing": "Eighth",
       "status": "available",
-      "last_verified": "2026-12-26T13:51:16-06:00",
+      "last_verified": "2026-12-26T17:46:45-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -7664,7 +7664,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:16-06:00",
+      "last_verified": "2026-12-26T17:46:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7694,7 +7694,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:17-06:00",
+      "last_verified": "2026-12-26T17:46:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7724,7 +7724,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:28-06:00",
+      "last_verified": "2026-12-26T17:46:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7754,7 +7754,7 @@
       "signed_by": null,
       "printing": "Seventh",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:28-06:00",
+      "last_verified": "2026-12-26T17:46:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7784,7 +7784,7 @@
       "signed_by": null,
       "printing": "Sixth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:29-06:00",
+      "last_verified": "2026-12-26T17:46:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7814,7 +7814,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:29-06:00",
+      "last_verified": "2026-12-26T17:46:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7844,7 +7844,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:30-06:00",
+      "last_verified": "2026-12-26T17:47:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7874,7 +7874,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:41-06:00",
+      "last_verified": "2026-12-26T17:47:11-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7904,7 +7904,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:41-06:00",
+      "last_verified": "2026-12-26T17:47:12-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7934,7 +7934,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:42-06:00",
+      "last_verified": "2026-12-26T17:47:12-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7964,7 +7964,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:42-06:00",
+      "last_verified": "2026-12-26T17:47:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -7994,7 +7994,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:43-06:00",
+      "last_verified": "2026-12-26T17:47:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8024,7 +8024,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:44-06:00",
+      "last_verified": "2026-12-26T17:47:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8054,7 +8054,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:54-06:00",
+      "last_verified": "2026-12-26T17:47:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8084,7 +8084,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:55-06:00",
+      "last_verified": "2026-12-26T17:47:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8114,7 +8114,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:56-06:00",
+      "last_verified": "2026-12-26T17:47:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8144,7 +8144,7 @@
       "signed_by": null,
       "printing": "Seventh",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:56-06:00",
+      "last_verified": "2026-12-26T17:47:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8174,7 +8174,7 @@
       "signed_by": null,
       "printing": "Sixth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:51:57-06:00",
+      "last_verified": "2026-12-26T17:47:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8204,7 +8204,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:07-06:00",
+      "last_verified": "2026-12-26T17:47:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8234,7 +8234,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:08-06:00",
+      "last_verified": "2026-12-26T17:47:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8264,7 +8264,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:09-06:00",
+      "last_verified": "2026-12-26T17:47:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8294,7 +8294,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:09-06:00",
+      "last_verified": "2026-12-26T17:47:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8324,7 +8324,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:10-06:00",
+      "last_verified": "2026-12-26T17:47:41-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8354,7 +8354,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:11-06:00",
+      "last_verified": "2026-12-26T17:47:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8384,7 +8384,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:21-06:00",
+      "last_verified": "2026-12-26T17:47:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8414,7 +8414,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:22-06:00",
+      "last_verified": "2026-12-26T17:47:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8444,7 +8444,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:22-06:00",
+      "last_verified": "2026-12-26T17:47:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8474,7 +8474,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:23-06:00",
+      "last_verified": "2026-12-26T17:47:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8504,7 +8504,7 @@
       "signed_by": null,
       "printing": "Sixth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:24-06:00",
+      "last_verified": "2026-12-26T17:47:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8534,7 +8534,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:24-06:00",
+      "last_verified": "2026-12-26T17:47:56-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8564,7 +8564,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:25-06:00",
+      "last_verified": "2026-12-26T17:47:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8594,7 +8594,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:36-06:00",
+      "last_verified": "2026-12-26T17:47:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8624,7 +8624,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:36-06:00",
+      "last_verified": "2026-12-26T17:47:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8654,7 +8654,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:37-06:00",
+      "last_verified": "2026-12-26T17:47:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8684,7 +8684,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:38-06:00",
+      "last_verified": "2026-12-26T17:48:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8714,7 +8714,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:38-06:00",
+      "last_verified": "2026-12-26T17:48:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8744,7 +8744,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:39-06:00",
+      "last_verified": "2026-12-26T17:48:12-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8774,7 +8774,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:50-06:00",
+      "last_verified": "2026-12-26T17:48:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8804,7 +8804,7 @@
       "signed_by": null,
       "printing": "Sixth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:50-06:00",
+      "last_verified": "2026-12-26T17:48:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8834,7 +8834,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:51-06:00",
+      "last_verified": "2026-12-26T17:48:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8864,7 +8864,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:51-06:00",
+      "last_verified": "2026-12-26T17:48:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8894,7 +8894,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:52-06:00",
+      "last_verified": "2026-12-26T17:48:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8924,7 +8924,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:53-06:00",
+      "last_verified": "2026-12-26T17:48:17-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8954,7 +8954,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:52:53-06:00",
+      "last_verified": "2026-12-26T17:48:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -8984,7 +8984,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:04-06:00",
+      "last_verified": "2026-12-26T17:48:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9014,7 +9014,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:05-06:00",
+      "last_verified": "2026-12-26T17:48:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9044,7 +9044,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:05-06:00",
+      "last_verified": "2026-12-26T17:48:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9074,7 +9074,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:06-06:00",
+      "last_verified": "2026-12-26T17:48:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9104,7 +9104,7 @@
       "signed_by": null,
       "printing": "Seventh",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:07-06:00",
+      "last_verified": "2026-12-26T17:48:32-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9134,7 +9134,7 @@
       "signed_by": null,
       "printing": "Sixth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:07-06:00",
+      "last_verified": "2026-12-26T17:48:32-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9164,7 +9164,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:18-06:00",
+      "last_verified": "2026-12-26T17:48:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9194,7 +9194,7 @@
       "signed_by": null,
       "printing": "1St",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:18-06:00",
+      "last_verified": "2026-12-26T17:48:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9224,7 +9224,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:19-06:00",
+      "last_verified": "2026-12-26T17:48:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9254,7 +9254,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:19-06:00",
+      "last_verified": "2026-12-26T17:48:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9284,7 +9284,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:20-06:00",
+      "last_verified": "2026-12-26T17:48:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9314,7 +9314,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:21-06:00",
+      "last_verified": "2026-12-26T17:48:47-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9344,7 +9344,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:31-06:00",
+      "last_verified": "2026-12-26T17:48:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9374,7 +9374,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:32-06:00",
+      "last_verified": "2026-12-26T17:48:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9404,7 +9404,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:33-06:00",
+      "last_verified": "2026-12-26T17:48:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9434,7 +9434,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:33-06:00",
+      "last_verified": "2026-12-26T17:49:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9464,7 +9464,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:34-06:00",
+      "last_verified": "2026-12-26T17:49:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9494,7 +9494,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:34-06:00",
+      "last_verified": "2026-12-26T17:49:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9524,7 +9524,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:45-06:00",
+      "last_verified": "2026-12-26T17:49:02-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9554,7 +9554,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:46-06:00",
+      "last_verified": "2026-12-26T17:49:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9584,7 +9584,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:47-06:00",
+      "last_verified": "2026-12-26T17:49:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9614,7 +9614,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:47-06:00",
+      "last_verified": "2026-12-26T17:49:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9644,7 +9644,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:48-06:00",
+      "last_verified": "2026-12-26T17:49:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9674,7 +9674,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:58-06:00",
+      "last_verified": "2026-12-26T17:49:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9704,7 +9704,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:53:59-06:00",
+      "last_verified": "2026-12-26T17:49:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9734,7 +9734,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:00-06:00",
+      "last_verified": "2026-12-26T17:49:17-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9764,7 +9764,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:00-06:00",
+      "last_verified": "2026-12-26T17:49:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9794,7 +9794,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:01-06:00",
+      "last_verified": "2026-12-26T17:49:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9824,7 +9824,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:01-06:00",
+      "last_verified": "2026-12-26T17:49:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9854,7 +9854,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:12-06:00",
+      "last_verified": "2026-12-26T17:49:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9884,7 +9884,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:13-06:00",
+      "last_verified": "2026-12-26T17:49:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9914,7 +9914,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:13-06:00",
+      "last_verified": "2026-12-26T17:49:32-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9944,7 +9944,7 @@
       "signed_by": "Scott Snyder",
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:14-06:00",
+      "last_verified": "2026-12-26T17:49:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -9974,7 +9974,7 @@
       "signed_by": null,
       "printing": "Fifth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:15-06:00",
+      "last_verified": "2026-12-26T17:49:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10004,7 +10004,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:15-06:00",
+      "last_verified": "2026-12-26T17:49:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10034,7 +10034,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:26-06:00",
+      "last_verified": "2026-12-26T17:49:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10064,7 +10064,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:26-06:00",
+      "last_verified": "2026-12-26T17:49:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10094,7 +10094,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:27-06:00",
+      "last_verified": "2026-12-26T17:49:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10124,7 +10124,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:28-06:00",
+      "last_verified": "2026-12-26T17:49:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10154,7 +10154,7 @@
       "signed_by": null,
       "printing": "1St",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:28-06:00",
+      "last_verified": "2026-12-26T17:49:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10184,7 +10184,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:29-06:00",
+      "last_verified": "2026-12-26T17:49:58-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10214,7 +10214,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:40-06:00",
+      "last_verified": "2026-12-26T17:49:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10244,7 +10244,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:40-06:00",
+      "last_verified": "2026-12-26T17:50:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10274,7 +10274,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:41-06:00",
+      "last_verified": "2026-12-26T17:50:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10304,7 +10304,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:42-06:00",
+      "last_verified": "2026-12-26T17:50:11-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10334,7 +10334,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:42-06:00",
+      "last_verified": "2026-12-26T17:50:12-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10364,7 +10364,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:43-06:00",
+      "last_verified": "2026-12-26T17:50:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10394,7 +10394,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:54-06:00",
+      "last_verified": "2026-12-26T17:50:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10424,7 +10424,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:54-06:00",
+      "last_verified": "2026-12-26T17:50:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10454,7 +10454,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:55-06:00",
+      "last_verified": "2026-12-26T17:50:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10484,7 +10484,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:55-06:00",
+      "last_verified": "2026-12-26T17:50:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10514,7 +10514,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:56-06:00",
+      "last_verified": "2026-12-26T17:50:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10544,7 +10544,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:54:57-06:00",
+      "last_verified": "2026-12-26T17:50:27-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10574,7 +10574,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:07-06:00",
+      "last_verified": "2026-12-26T17:50:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10604,7 +10604,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:08-06:00",
+      "last_verified": "2026-12-26T17:50:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10634,7 +10634,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:09-06:00",
+      "last_verified": "2026-12-26T17:50:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10664,7 +10664,7 @@
       "signed_by": null,
       "printing": "Fourth",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:09-06:00",
+      "last_verified": "2026-12-26T17:50:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10694,7 +10694,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:10-06:00",
+      "last_verified": "2026-12-26T17:50:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10724,7 +10724,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:10-06:00",
+      "last_verified": "2026-12-26T17:50:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10754,7 +10754,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:21-06:00",
+      "last_verified": "2026-12-26T17:50:42-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10784,7 +10784,7 @@
       "signed_by": null,
       "printing": "Third",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:22-06:00",
+      "last_verified": "2026-12-26T17:50:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10814,7 +10814,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:55:22-06:00",
+      "last_verified": "2026-12-26T17:50:44-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -10844,7 +10844,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:55:23-06:00",
+      "last_verified": "2026-12-26T17:50:44-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -10874,7 +10874,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:55:23-06:00",
+      "last_verified": "2026-12-26T17:50:45-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -10904,7 +10904,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:55:24-06:00",
+      "last_verified": "2026-12-26T17:50:46-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -10934,7 +10934,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "available",
-      "last_verified": "2026-12-26T13:55:35-06:00",
+      "last_verified": "2026-12-26T17:50:57-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -10960,7 +10960,7 @@
       "format": "collected edition (hardcover)",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:35-06:00",
+      "last_verified": "2026-12-26T17:50:57-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -10986,7 +10986,7 @@
       "format": "collected edition (hardcover)",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:55:36-06:00",
+      "last_verified": "2026-12-26T17:50:58-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -11012,7 +11012,7 @@
       "format": "collected edition (hardcover) (signed)",
       "signed_by": "Scott Snyder",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:37-06:00",
+      "last_verified": "2026-12-26T17:50:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -11038,7 +11038,7 @@
       "format": "collected edition (hardcover)",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:55:37-06:00",
+      "last_verified": "2026-12-26T17:51:00-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -11064,7 +11064,7 @@
       "format": "collected edition (hardcover)",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:55:38-06:00",
+      "last_verified": "2026-12-26T17:51:00-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -11090,7 +11090,7 @@
       "format": "collected edition (hardcover)",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:49-06:00",
+      "last_verified": "2026-12-26T17:51:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -11120,7 +11120,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:49-06:00",
+      "last_verified": "2026-12-26T17:51:12-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -11150,7 +11150,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:50-06:00",
+      "last_verified": "2026-12-26T17:51:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -11180,7 +11180,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:50-06:00",
+      "last_verified": "2026-12-26T17:51:13-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -11206,7 +11206,7 @@
       "format": "collected edition (hardcover)",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:51-06:00",
+      "last_verified": "2026-12-26T17:51:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -11232,7 +11232,7 @@
       "format": "collected edition (trade paperback)",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:55:51-06:00",
+      "last_verified": "2026-12-26T17:51:15-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -11258,7 +11258,7 @@
       "format": "collected edition (trade paperback) (signed)",
       "signed_by": "Scott Snyder",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:55:52-06:00",
+      "last_verified": "2026-12-26T17:51:15-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -11284,7 +11284,7 @@
       "format": "collected edition (trade paperback)",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:56:03-06:00",
+      "last_verified": "2026-12-26T17:51:16-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "preorder": "n/a"
     },
@@ -11310,7 +11310,7 @@
       "format": "collected edition (trade paperback)",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:03-06:00",
+      "last_verified": "2026-12-26T17:51:17-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -11336,7 +11336,7 @@
       "format": "collected edition (trade paperback)",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:04-06:00",
+      "last_verified": "2026-12-26T17:51:28-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -11366,7 +11366,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:56:05-06:00",
+      "last_verified": "2026-12-26T17:51:28-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-1.jpg",
       "preorder": "n/a"
@@ -11397,7 +11397,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:05-06:00",
+      "last_verified": "2026-12-26T17:51:29-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-tbd-artist-midnight-special-variant.jpg",
       "preorder": "closed"
@@ -11428,7 +11428,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:06-06:00",
+      "last_verified": "2026-12-26T17:51:30-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-cover-a-signed-by-phillip-kennedy-johnson.webp",
       "preorder": "closed"
@@ -11459,7 +11459,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:17-06:00",
+      "last_verified": "2026-12-26T17:51:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-tbd-artist-1-variant.jpg",
       "preorder": "closed"
@@ -11490,7 +11490,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:17-06:00",
+      "last_verified": "2026-12-26T17:51:31-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-tbd-artist-2-variant.jpg",
       "preorder": "closed"
@@ -11521,7 +11521,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:18-06:00",
+      "last_verified": "2026-12-26T17:51:32-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-tbd-artist-movie-homage-variant.jpg",
       "preorder": "closed"
@@ -11552,7 +11552,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:18-06:00",
+      "last_verified": "2026-12-26T17:51:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-clayton-crain-3-part-connecting-variant.jpg",
       "preorder": "closed"
@@ -11583,7 +11583,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:19-06:00",
+      "last_verified": "2026-12-26T17:51:43-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-cover-b-ryan-stegman-variant-signed-by-phillip-kennedy-johns.jpg",
       "preorder": "closed"
@@ -11614,7 +11614,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:30-06:00",
+      "last_verified": "2026-12-26T17:51:44-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-uncloaked-2nd-printing.jpg",
       "preorder": "closed"
@@ -11645,7 +11645,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:30-06:00",
+      "last_verified": "2026-12-26T17:51:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-cover-h-eric-canete-variant-signed-by-phillip-kennedy-johnso.jpg",
       "preorder": "closed"
@@ -11676,7 +11676,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:31-06:00",
+      "last_verified": "2026-12-26T17:51:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-cover-i-inhyuk-lee-variant.jpg",
       "preorder": "closed"
@@ -11707,7 +11707,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:32-06:00",
+      "last_verified": "2026-12-26T17:51:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-cover-i-inhyuk-lee-variant-signed-by-phillip-kennedy-johnson.jpg",
       "preorder": "closed"
@@ -11738,7 +11738,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:33-06:00",
+      "last_verified": "2026-12-26T17:51:47-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-cover-d-skan-midnight-horror-homage-variant-signed-by-philli.jpg",
       "preorder": "closed"
@@ -11769,7 +11769,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:56:33-06:00",
+      "last_verified": "2026-12-26T17:51:58-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-1-1-50-tbd-artist-midnight-special-virgin-variant.jpg",
       "preorder": "n/a"
@@ -11800,7 +11800,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:56:34-06:00",
+      "last_verified": "2026-12-26T17:51:58-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-1-1-25-tbd-artist-variant.jpg",
       "preorder": "n/a"
@@ -11831,7 +11831,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:45-06:00",
+      "last_verified": "2026-12-26T17:51:59-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-cover-c-peach-momoko-midnight-special-variant-signed-by-phil.jpg",
       "preorder": "closed"
@@ -11862,7 +11862,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:46-06:00",
+      "last_verified": "2026-12-26T17:52:00-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-cover-f-clayton-crain-3-part-connecting-variant-signed-by-ph.jpg",
       "preorder": "closed"
@@ -11893,7 +11893,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "available",
-      "last_verified": "2026-12-26T13:56:46-06:00",
+      "last_verified": "2026-12-26T17:52:01-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-1-1-50-peach-momoko-midnight-special-virgin-variant-signed-by-.jpg",
       "preorder": "n/a"
@@ -11924,7 +11924,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:47-06:00",
+      "last_verified": "2026-12-26T17:52:01-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-uncloaked-3rd-printing-wdc-variant.jpg",
       "preorder": "closed"
@@ -11955,7 +11955,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:56:47-06:00",
+      "last_verified": "2026-12-26T17:52:02-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-1-1-100-tbd-artist-virgin-variant.jpg",
       "preorder": "n/a"
@@ -11986,7 +11986,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "available",
-      "last_verified": "2026-12-26T13:56:48-06:00",
+      "last_verified": "2026-12-26T17:52:13-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-1-1-25-jeehyung-lee-midnight-gallery-variant-signed-by-phillip.jpg",
       "preorder": "n/a"
@@ -12017,7 +12017,7 @@
       "format": "single issue (signed)",
       "signed_by": "Phillip Kennedy Johnson",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:56:59-06:00",
+      "last_verified": "2026-12-26T17:52:14-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-midnight-spider-man-1-1-100-cover-j-inhyuk-lee-virgin-variant-signed-by-phillip-ke.jpg",
       "preorder": "closed"
@@ -12048,8 +12048,8 @@
       "format": "single issue",
       "signed_by": null,
       "status": "preorder_open",
+      "last_verified": "2026-12-26T17:52:15-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
-      "last_verified": "2026-12-26T13:56:59-06:00",
       "preorder": "open"
     },
     {
@@ -12078,8 +12078,8 @@
       "format": "single issue",
       "signed_by": null,
       "status": "preorder_open",
+      "last_verified": "2026-12-26T17:52:16-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
-      "last_verified": "2026-12-26T13:57:00-06:00",
       "preorder": "open"
     },
     {
@@ -12108,8 +12108,8 @@
       "format": "single issue",
       "signed_by": null,
       "status": "preorder_open",
+      "last_verified": "2026-12-26T17:52:16-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
-      "last_verified": "2026-12-26T13:57:00-06:00",
       "preorder": "open"
     },
     {
@@ -12138,8 +12138,8 @@
       "format": "single issue",
       "signed_by": null,
       "status": "preorder_open",
+      "last_verified": "2026-12-26T17:52:17-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
-      "last_verified": "2026-12-26T13:57:01-06:00",
       "preorder": "open"
     },
     {
@@ -12168,10 +12168,10 @@
       "format": "single issue",
       "signed_by": null,
       "status": "preorder_open",
+      "last_verified": "2026-12-26T17:52:18-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
-      "last_verified": "2026-12-26T13:57:02-06:00",
-      "preorder": "open",
-      "image_local": "covers/impulse-midnight-spider-man-6-cover-a.jpg"
+      "image_local": "covers/impulse-midnight-spider-man-6-cover-a.jpg",
+      "preorder": "open"
     },
     {
       "id": "impulse-midnight-spider-man-2-cover-a",
@@ -12199,7 +12199,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:57:12-06:00",
+      "last_verified": "2026-12-26T17:52:29-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-2-cover-a.jpg",
       "preorder": "n/a"
@@ -12230,7 +12230,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:57:13-06:00",
+      "last_verified": "2026-12-26T17:52:29-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-3-cover-a.jpg",
       "preorder": "n/a"
@@ -12261,7 +12261,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:57:14-06:00",
+      "last_verified": "2026-12-26T17:52:30-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-3-cover-e-derrick-chew-midnight-gallery-1-25-variant.jpg",
       "preorder": "n/a"
@@ -12292,7 +12292,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:57:14-06:00",
+      "last_verified": "2026-12-26T17:52:31-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-2-cover-f-peach-momoko-midnight-special-virgin-1-50-variant.jpg",
       "preorder": "n/a"
@@ -12323,7 +12323,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "available",
-      "last_verified": "2026-12-26T13:57:15-06:00",
+      "last_verified": "2026-12-26T17:52:32-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-midnight-spider-man-2-cover-e-simone-bianchi-midnight-gallery-1-25-variant.jpg",
       "preorder": "n/a"
@@ -12354,7 +12354,7 @@
       "signed_by": null,
       "printing": "3Rd",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:01-06:00",
+      "last_verified": "2026-12-26T17:54:08-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12384,7 +12384,7 @@
       "signed_by": null,
       "printing": "3Rd",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:01-06:00",
+      "last_verified": "2026-12-26T17:54:08-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12414,7 +12414,7 @@
       "signed_by": null,
       "printing": "3Rd",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:01-06:00",
+      "last_verified": "2026-12-26T17:54:08-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12444,7 +12444,7 @@
       "signed_by": null,
       "printing": "4Th",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:02-06:00",
+      "last_verified": "2026-12-26T17:54:09-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12474,7 +12474,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:02-06:00",
+      "last_verified": "2026-12-26T17:54:09-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12504,7 +12504,7 @@
       "signed_by": null,
       "printing": "Second",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:02-06:00",
+      "last_verified": "2026-12-26T17:54:09-06:00",
       "evidence": "Storefront JS available=false and no enabled purchase button ('none')",
       "preorder": "closed"
     },
@@ -12534,7 +12534,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:02-06:00",
+      "last_verified": "2026-12-26T17:54:10-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12564,7 +12564,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:03-06:00",
+      "last_verified": "2026-12-26T17:54:10-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12594,7 +12594,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:03-06:00",
+      "last_verified": "2026-12-26T17:54:10-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12624,7 +12624,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:03-06:00",
+      "last_verified": "2026-12-26T17:54:11-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12654,7 +12654,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:03-06:00",
+      "last_verified": "2026-12-26T17:54:11-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12684,7 +12684,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:04-06:00",
+      "last_verified": "2026-12-26T17:54:12-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12714,7 +12714,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:04-06:00",
+      "last_verified": "2026-12-26T17:54:12-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12744,7 +12744,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:04-06:00",
+      "last_verified": "2026-12-26T17:54:12-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12774,7 +12774,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:04-06:00",
+      "last_verified": "2026-12-26T17:54:13-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12804,7 +12804,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:05-06:00",
+      "last_verified": "2026-12-26T17:54:13-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12834,7 +12834,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:05-06:00",
+      "last_verified": "2026-12-26T17:54:13-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12864,7 +12864,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:59:05-06:00",
+      "last_verified": "2026-12-26T17:54:14-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12894,7 +12894,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:26-06:00",
+      "last_verified": "2026-12-26T17:54:14-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12924,7 +12924,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:27-06:00",
+      "last_verified": "2026-12-26T17:54:15-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12954,7 +12954,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:27-06:00",
+      "last_verified": "2026-12-26T17:52:46-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -12984,7 +12984,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:28-06:00",
+      "last_verified": "2026-12-26T17:52:47-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13014,7 +13014,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:28-06:00",
+      "last_verified": "2026-12-26T17:52:47-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13044,7 +13044,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:29-06:00",
+      "last_verified": "2026-12-26T17:52:48-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13074,7 +13074,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:30-06:00",
+      "last_verified": "2026-12-26T17:52:49-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13104,7 +13104,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:30-06:00",
+      "last_verified": "2026-12-26T17:52:49-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13134,7 +13134,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:31-06:00",
+      "last_verified": "2026-12-26T17:52:50-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13164,7 +13164,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:31-06:00",
+      "last_verified": "2026-12-26T17:52:51-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13194,7 +13194,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:57:32-06:00",
+      "last_verified": "2026-12-26T17:52:51-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13224,7 +13224,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:57:33-06:00",
+      "last_verified": "2026-12-26T17:52:52-06:00",
       "evidence": "Storefront JS available=false and no enabled purchase button ('none')",
       "preorder": "closed"
     },
@@ -13254,7 +13254,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:03-06:00",
+      "last_verified": "2026-12-26T17:53:03-06:00",
       "evidence": "Storefront JS available=false and no enabled purchase button ('none')",
       "preorder": "closed"
     },
@@ -13284,7 +13284,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:04-06:00",
+      "last_verified": "2026-12-26T17:53:14-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13314,7 +13314,7 @@
       "signed_by": null,
       "printing": "Eighth",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:15-06:00",
+      "last_verified": "2026-12-26T17:53:14-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13344,7 +13344,7 @@
       "signed_by": null,
       "printing": "5Th",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:15-06:00",
+      "last_verified": "2026-12-26T17:53:15-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13374,7 +13374,7 @@
       "signed_by": null,
       "printing": "3Rd",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:16-06:00",
+      "last_verified": "2026-12-26T17:53:16-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13404,7 +13404,7 @@
       "signed_by": null,
       "printing": "3Rd",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:16-06:00",
+      "last_verified": "2026-12-26T17:53:17-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13434,7 +13434,7 @@
       "signed_by": null,
       "printing": "3Rd",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:17-06:00",
+      "last_verified": "2026-12-26T17:53:17-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13464,7 +13464,7 @@
       "signed_by": null,
       "printing": "4Th",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:17-06:00",
+      "last_verified": "2026-12-26T17:53:18-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "preorder": "n/a"
     },
@@ -13494,7 +13494,7 @@
       "signed_by": null,
       "printing": "3Rd",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:58:18-06:00",
+      "last_verified": "2026-12-26T17:53:19-06:00",
       "evidence": "Storefront JS available=false and no enabled purchase button ('none')",
       "preorder": "closed"
     },
@@ -13524,7 +13524,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:29-06:00",
+      "last_verified": "2026-12-26T17:53:30-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "image_local": "covers/route66-75960621681900113-midnight-spider-man-1.jpg",
       "preorder": "n/a"
@@ -13555,7 +13555,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:29-06:00",
+      "last_verified": "2026-12-26T17:53:30-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "image_local": "covers/route66-75960621681900311-midnight-spider-man-3.jpg",
       "preorder": "n/a"
@@ -13586,7 +13586,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:30-06:00",
+      "last_verified": "2026-12-26T17:53:31-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "image_local": "covers/route66-75960621681900321-midnight-spider-man-3.jpg",
       "preorder": "n/a"
@@ -13617,7 +13617,7 @@
       "format": "single issue",
       "signed_by": null,
       "status": "needs_verification",
-      "last_verified": "2026-12-26T13:58:30-06:00",
+      "last_verified": "2026-12-26T17:53:32-06:00",
       "evidence": "Contradictory signals (js_available=True, button='', disabled=False)",
       "image_local": "covers/route66-75960621681900331-midnight-spider-man-3.jpg",
       "preorder": "n/a"
@@ -13648,7 +13648,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:07-06:00",
+      "last_verified": "2026-12-26T17:54:16-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -13678,7 +13678,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:07-06:00",
+      "last_verified": "2026-12-26T17:54:17-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -13708,7 +13708,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:08-06:00",
+      "last_verified": "2026-12-26T17:54:17-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -13738,7 +13738,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:08-06:00",
+      "last_verified": "2026-12-26T17:54:17-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/skottie-shop-absolute-batman-20-cgc-sig-series-9-9-set-of-three.jpg",
       "preorder": "closed"
@@ -13769,7 +13769,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:08-06:00",
+      "last_verified": "2026-12-26T17:54:18-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -13799,7 +13799,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:08-06:00",
+      "last_verified": "2026-12-26T17:54:18-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -13829,7 +13829,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:09-06:00",
+      "last_verified": "2026-12-26T17:54:19-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -13859,7 +13859,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:09-06:00",
+      "last_verified": "2026-12-26T17:54:19-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/skottie-shop-absolute-batman-24-artist-exclusive.jpg",
       "preorder": "closed"
@@ -13890,7 +13890,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:09-06:00",
+      "last_verified": "2026-12-26T17:54:19-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -13920,7 +13920,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:09-06:00",
+      "last_verified": "2026-12-26T17:54:20-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -13950,7 +13950,7 @@
       "signed_by": null,
       "printing": "First",
       "status": "sold_out",
-      "last_verified": "2026-12-26T13:59:10-06:00",
+      "last_verified": "2026-12-26T17:54:20-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "preorder": "closed"
     },
@@ -14123,7 +14123,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-09-24T15:38:37-05:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:05:40-06:00",
+      "last_verified": "2026-12-26T18:00:59-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-aint-no-grave-tp-cvr-a-jorge-corona.jpg",
       "preorder": "n/a"
@@ -14157,7 +14157,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-09-24T15:38:37-05:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:05:41-06:00",
+      "last_verified": "2026-12-26T18:01:00-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-aint-no-grave-tp-cvr-b-inc-1-10-skottie-young-var.jpg",
       "preorder": "n/a"
@@ -15346,7 +15346,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-09-25T21:57:57-05:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:05:42-06:00",
+      "last_verified": "2026-12-26T18:01:02-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-avengers-2026-2-skottie-young-variant.jpg",
       "preorder": "n/a"
@@ -15371,7 +15371,6 @@
       "verification": "live",
       "image_url": "https://cdn.shopify.com/s/files/1/0015/6873/5334/files/75960621380100331_ac275f68-9686-43c4-bf86-15b86f3e91ce.jpg?v=1797120833",
       "published_at": "2026-10-23T18:56:41-05:00",
-      "tag_preorder": false,
       "issue": "3",
       "variant": "Cover D — Skottie Young",
       "variant_type": "variant",
@@ -15381,7 +15380,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-05T13:08:53-06:00",
       "status": "sold_out",
-      "last_verified": "2026-12-26T09:39:49-06:00",
+      "last_verified": "2026-12-26T18:01:03-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/impulse-avengers-2026-3-cover-d-skottie-young-variant.jpg",
       "preorder": "closed"
@@ -15415,7 +15414,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-20T22:41:47-06:00",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T14:05:44-06:00",
+      "last_verified": "2026-12-26T18:01:04-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "preorder": "open"
     },
@@ -15448,10 +15447,10 @@
       "artist": "Skottie Young",
       "first_seen": "2026-12-26T14:05:40-06:00",
       "status": "preorder_open",
+      "last_verified": "2026-12-26T18:01:05-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
-      "last_verified": "2026-12-26T14:05:45-06:00",
-      "preorder": "open",
-      "image_local": "covers/impulse-avengers-2026-5-cover-d-skottie-young-variant-variant.jpg"
+      "image_local": "covers/impulse-avengers-2026-5-cover-d-skottie-young-variant-variant.jpg",
+      "preorder": "open"
     },
     {
       "id": "impulse-avengers-twilight-1-skottie-young-variant",
@@ -15762,7 +15761,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-09-09T19:54:36-05:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:05:46-06:00",
+      "last_verified": "2026-12-26T18:01:06-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-dnx-1-skottie-young-variant.jpg",
       "preorder": "n/a"
@@ -15831,7 +15830,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-09-09T19:54:36-05:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:05:47-06:00",
+      "last_verified": "2026-12-26T18:01:08-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-queen-in-black-1-skottie-young-virgin-variant.jpg",
       "preorder": "n/a"
@@ -15865,7 +15864,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-09-09T19:54:36-05:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:05:48-06:00",
+      "last_verified": "2026-12-26T18:01:09-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/impulse-scarlet-witch-1-skottie-youngs-big-marvel-virgin-sketch-variant.jpg",
       "preorder": "n/a"
@@ -16424,7 +16423,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-21T07:24:43-06:00",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T14:05:49-06:00",
+      "last_verified": "2026-12-26T18:01:10-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "image_local": "covers/impulse-chainkata-4-cvr-c-skottie-young-var.jpg",
       "preorder": "open"
@@ -16458,8 +16457,8 @@
       "artist": "Skottie Young",
       "first_seen": "2026-12-26T14:05:40-06:00",
       "status": "preorder_open",
+      "last_verified": "2026-12-26T18:01:23-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
-      "last_verified": "2026-12-26T14:06:02-06:00",
       "preorder": "open"
     },
     {
@@ -16491,8 +16490,8 @@
       "artist": "Skottie Young",
       "first_seen": "2026-12-26T14:05:40-06:00",
       "status": "preorder_open",
+      "last_verified": "2026-12-26T18:01:25-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
-      "last_verified": "2026-12-26T14:06:03-06:00",
       "preorder": "open"
     },
     {
@@ -16524,8 +16523,8 @@
       "artist": "Skottie Young",
       "first_seen": "2026-12-26T14:05:40-06:00",
       "status": "preorder_open",
+      "last_verified": "2026-12-26T18:01:26-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
-      "last_verified": "2026-12-26T14:06:05-06:00",
       "preorder": "open"
     },
     {
@@ -16557,7 +16556,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-12-20T02:22:53-06:00",
       "status": "preorder_open",
-      "last_verified": "2026-12-26T14:06:06-06:00",
+      "last_verified": "2026-12-26T18:01:27-06:00",
       "evidence": "Storefront JS available=true and enabled 'Pre-order' button in the /cart/add form",
       "image_local": "covers/impulse-fight-back-cosmo-1-of-6-cvr-b-skottie-young-var.jpg",
       "preorder": "open"
@@ -16622,7 +16621,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-12-09T22:28:23-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:06:22-06:00",
+      "last_verified": "2026-12-26T18:01:44-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2609730.jpg",
       "preorder": "n/a"
@@ -16652,7 +16651,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-25T17:20:11-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:06:39-06:00",
+      "last_verified": "2026-12-26T18:02:01-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2597509.jpg",
       "preorder": "n/a"
@@ -16682,7 +16681,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-11T14:33:52-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:06:55-06:00",
+      "last_verified": "2026-12-26T18:02:18-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2597295.jpg",
       "preorder": "n/a"
@@ -16712,7 +16711,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-05T13:08:53-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:07:12-06:00",
+      "last_verified": "2026-12-26T18:02:34-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2576490.jpg",
       "preorder": "n/a"
@@ -16742,7 +16741,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-05T13:08:53-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:07:29-06:00",
+      "last_verified": "2026-12-26T18:02:51-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2597290.jpg",
       "preorder": "n/a"
@@ -16772,7 +16771,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-05T13:08:53-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:07:45-06:00",
+      "last_verified": "2026-12-26T18:03:08-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2597278.jpg",
       "preorder": "n/a"
@@ -16802,7 +16801,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-05T13:08:53-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:08:02-06:00",
+      "last_verified": "2026-12-26T18:03:25-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2577415.jpg",
       "preorder": "n/a"
@@ -16832,7 +16831,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-11-05T13:08:53-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:08:18-06:00",
+      "last_verified": "2026-12-26T18:03:42-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2586791.jpg",
       "preorder": "n/a"
@@ -17762,7 +17761,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-12-16T13:05:44-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:08:35-06:00",
+      "last_verified": "2026-12-26T18:03:59-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-1984824.jpg",
       "preorder": "n/a"
@@ -17852,7 +17851,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-12-08T14:13:00-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:08:51-06:00",
+      "last_verified": "2026-12-26T18:04:16-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2631677.jpg",
       "preorder": "n/a"
@@ -18152,7 +18151,7 @@
       "artist": "Skottie Young",
       "first_seen": "2026-12-16T13:05:44-06:00",
       "status": "needs_verification",
-      "last_verified": "2026-12-26T14:09:08-06:00",
+      "last_verified": "2026-12-26T18:04:33-06:00",
       "evidence": "Purchase-control endpoint answered HTTP 500",
       "image_local": "covers/midtown-2317769.jpg",
       "preorder": "n/a"
@@ -18742,7 +18741,6 @@
       "editions_available": 0,
       "release_date": null,
       "foc_date": null,
-      "tag_preorder": false,
       "listing_url": "https://skottieyoung.com/products/absolute-batman-20-exclusive",
       "source_type": "retailer",
       "verification": "live",
@@ -18750,24 +18748,10 @@
       "published_at": "2026-11-30T19:00:03-06:00",
       "first_seen": "2026-11-30T22:39:56-06:00",
       "status": "sold_out",
-      "last_verified": "2026-12-26T09:43:03-06:00",
+      "last_verified": "2026-12-26T18:04:34-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/skottie-shop-absolute-batman-20-exclusive.jpg",
-      "preorder": "closed",
-      "_old_editions": [
-        {
-          "edition": "unsigned set FINAL SALE $120",
-          "price_usd": 120.0,
-          "available": false,
-          "sku": null
-        },
-        {
-          "edition": "signed set FINAL SALE $155",
-          "price_usd": 155.0,
-          "available": false,
-          "sku": null
-        }
-      ]
+      "preorder": "closed"
     },
     {
       "id": "skottie-shop-absolute-batman-24-artist-exclusive",
@@ -19844,7 +19828,6 @@
       "editions_available": 0,
       "release_date": null,
       "foc_date": null,
-      "tag_preorder": false,
       "listing_url": "https://skottieyoung.com/products/chainkata-1-2nd-printing-artist-exclusive",
       "source_type": "retailer",
       "verification": "live",
@@ -19852,30 +19835,10 @@
       "published_at": "2026-12-16T10:00:09-06:00",
       "first_seen": "2026-12-16T13:05:44-06:00",
       "status": "sold_out",
-      "last_verified": "2026-12-26T09:43:04-06:00",
+      "last_verified": "2026-12-26T18:04:35-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/skottie-shop-chainkata-1-2nd-printing-artist-exclusive.jpg",
-      "preorder": "closed",
-      "_old_editions": [
-        {
-          "edition": "Unsigned $40",
-          "price_usd": 40.0,
-          "available": false,
-          "sku": "US Chain 2print"
-        },
-        {
-          "edition": "Signed with COA $55",
-          "price_usd": 55.0,
-          "available": false,
-          "sku": "Signed Chain 2print"
-        },
-        {
-          "edition": "CGC SIGNATURE SERIES 9.8 $180",
-          "price_usd": 180.0,
-          "available": false,
-          "sku": "CGC Chain 2nd print"
-        }
-      ]
+      "preorder": "closed"
     },
     {
       "id": "skottie-shop-chainkata-1-artist-exclusive",
@@ -19918,7 +19881,6 @@
       "editions_available": 0,
       "release_date": null,
       "foc_date": null,
-      "tag_preorder": false,
       "listing_url": "https://skottieyoung.com/products/chainkata-1-artist-exclusive",
       "source_type": "retailer",
       "verification": "live",
@@ -19926,30 +19888,10 @@
       "published_at": "2026-10-22T10:00:03-05:00",
       "first_seen": "2026-11-05T13:08:53-06:00",
       "status": "sold_out",
-      "last_verified": "2026-12-26T09:43:05-06:00",
+      "last_verified": "2026-12-26T18:04:36-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/skottie-shop-chainkata-1-artist-exclusive.jpg",
-      "preorder": "closed",
-      "_old_editions": [
-        {
-          "edition": "Unsigned $25",
-          "price_usd": 25.0,
-          "available": false,
-          "sku": "Chain Unsigned"
-        },
-        {
-          "edition": "Signed with COA $40",
-          "price_usd": 40.0,
-          "available": false,
-          "sku": "Chain Signed"
-        },
-        {
-          "edition": "CGC SIGNATURE SERIES 9.8 $175",
-          "price_usd": 175.0,
-          "available": false,
-          "sku": "Chain CGC 9.8"
-        }
-      ]
+      "preorder": "closed"
     },
     {
       "id": "skottie-shop-creature-from-the-black-lagoon-lives",
@@ -20221,7 +20163,7 @@
       "published_at": "2026-11-23T16:36:31-06:00",
       "first_seen": "2026-11-23T17:19:03-06:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:09:09-06:00",
+      "last_verified": "2026-12-26T18:04:38-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/skottie-shop-the-infernal-hulk-vs-wolverine-1-signed-copy.jpg",
       "preorder": "n/a"
@@ -20262,7 +20204,7 @@
       "published_at": "2026-11-23T16:37:32-06:00",
       "first_seen": "2026-11-23T17:19:03-06:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:09:10-06:00",
+      "last_verified": "2026-12-26T18:04:39-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/skottie-shop-dnx-5-signed.jpg",
       "preorder": "n/a"
@@ -20346,7 +20288,6 @@
       "editions_available": 0,
       "release_date": null,
       "foc_date": null,
-      "tag_preorder": false,
       "listing_url": "https://skottieyoung.com/products/dnx-3",
       "source_type": "retailer",
       "verification": "live",
@@ -20354,18 +20295,10 @@
       "published_at": "2026-10-20T13:19:44-05:00",
       "first_seen": "2026-11-05T13:08:53-06:00",
       "status": "sold_out",
-      "last_verified": "2026-12-26T09:43:08-06:00",
+      "last_verified": "2026-12-26T18:04:40-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/skottie-shop-dnx-3.jpg",
-      "preorder": "closed",
-      "_old_editions": [
-        {
-          "edition": "Default Title",
-          "price_usd": 20.0,
-          "available": false,
-          "sku": "DNX 3"
-        }
-      ]
+      "preorder": "closed"
     },
     {
       "id": "skottie-shop-feral-2",
@@ -20706,7 +20639,6 @@
       "editions_available": 0,
       "release_date": null,
       "foc_date": null,
-      "tag_preorder": false,
       "listing_url": "https://skottieyoung.com/products/it-demands-sacrifice-1",
       "source_type": "retailer",
       "verification": "live",
@@ -20714,18 +20646,10 @@
       "published_at": "2026-10-20T13:19:42-05:00",
       "first_seen": "2026-11-05T13:08:53-06:00",
       "status": "sold_out",
-      "last_verified": "2026-12-26T09:43:09-06:00",
+      "last_verified": "2026-12-26T18:04:41-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/skottie-shop-it-demands-sacrifice-1.jpg",
-      "preorder": "closed",
-      "_old_editions": [
-        {
-          "edition": "Default Title",
-          "price_usd": 23.0,
-          "available": false,
-          "sku": "It Demands Sacrifice"
-        }
-      ]
+      "preorder": "closed"
     },
     {
       "id": "skottie-shop-lobo-1-exclusive",
@@ -20879,7 +20803,7 @@
       "published_at": "2026-12-15T10:22:53-06:00",
       "first_seen": "2026-12-15T11:26:04-06:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:09:11-06:00",
+      "last_verified": "2026-12-26T18:04:42-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/skottie-shop-lobo-10-signed.jpg",
       "preorder": "n/a"
@@ -20926,7 +20850,7 @@
       "published_at": "2026-11-18T09:35:50-06:00",
       "first_seen": "2026-11-18T13:58:52-06:00",
       "status": "available",
-      "last_verified": "2026-12-26T14:09:12-06:00",
+      "last_verified": "2026-12-26T18:04:43-06:00",
       "evidence": "Storefront JS available=true and enabled 'Add to cart' button in the /cart/add form",
       "image_local": "covers/skottie-shop-lobo-9-signed.jpg",
       "preorder": "n/a"
@@ -21788,7 +21712,6 @@
       "editions_available": 0,
       "release_date": null,
       "foc_date": null,
-      "tag_preorder": false,
       "listing_url": "https://skottieyoung.com/products/the-infernal-hulk-vs-avengers-1-signed",
       "source_type": "retailer",
       "verification": "live",
@@ -21796,18 +21719,10 @@
       "published_at": "2026-12-02T17:59:37-06:00",
       "first_seen": "2026-12-03T10:13:02-06:00",
       "status": "sold_out",
-      "last_verified": "2026-12-26T09:43:12-06:00",
+      "last_verified": "2026-12-26T18:04:45-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/skottie-shop-the-infernal-hulk-vs-avengers-1-signed.jpg",
-      "preorder": "closed",
-      "_old_editions": [
-        {
-          "edition": "Default Title",
-          "price_usd": 20.0,
-          "available": false,
-          "sku": null
-        }
-      ]
+      "preorder": "closed"
     },
     {
       "id": "skottie-shop-the-infernal-hulk-vs-spider-man-1-signed",
@@ -21838,7 +21753,6 @@
       "editions_available": 0,
       "release_date": null,
       "foc_date": null,
-      "tag_preorder": false,
       "listing_url": "https://skottieyoung.com/products/the-infernal-hulk-vs-spider-man-1-signed",
       "source_type": "retailer",
       "verification": "live",
@@ -21846,18 +21760,10 @@
       "published_at": "2026-11-23T16:40:46-06:00",
       "first_seen": "2026-11-23T17:19:03-06:00",
       "status": "sold_out",
-      "last_verified": "2026-12-26T09:43:14-06:00",
+      "last_verified": "2026-12-26T18:04:46-06:00",
       "evidence": "Storefront JS available=false and disabled purchase button ('Sold out')",
       "image_local": "covers/skottie-shop-the-infernal-hulk-vs-spider-man-1-signed.jpg",
-      "preorder": "closed",
-      "_old_editions": [
-        {
-          "edition": "Default Title",
-          "price_usd": 20.0,
-          "available": false,
-          "sku": "Hulk vs. Spider-man Ws"
-        }
-      ]
+      "preorder": "closed"
     },
     {
       "id": "skottie-shop-the-invisible-man-1",
@@ -25513,7 +25419,7 @@
       "published_at": "2026-07-02T16:25:01-05:00",
       "first_seen": "2026-09-09T19:54:36-05:00",
       "status": "unknown",
-      "last_verified": "2026-12-26T09:43:14-06:00",
+      "last_verified": "2026-12-26T18:04:47-06:00",
       "evidence": "Product endpoint 404 — listing may have been removed",
       "image_local": "covers/skottie-shop-i-hate-fairyland-youngblood-team-up-1-signed.jpg",
       "preorder": "n/a"
@@ -25650,6 +25556,24 @@
     }
   ],
   "activity": [
+    {
+      "id": "act-2026-12-26T18:04:43-06:00-339984",
+      "detected_at": "2026-12-26T18:04:43-06:00",
+      "type": "price_change",
+      "series_id": "sy",
+      "creator_id": "skottie-young",
+      "text": "LOBO #9 Signed signed · warehouse sale at skottieyoung.com (Stupid Fresh Mess): price changed from $60.00 to $18.00.",
+      "source_url": "https://skottieyoung.com/products/lobo-9-signed"
+    },
+    {
+      "id": "act-2026-12-26T18:04:42-06:00-a30505",
+      "detected_at": "2026-12-26T18:04:42-06:00",
+      "type": "price_change",
+      "series_id": "sy",
+      "creator_id": "skottie-young",
+      "text": "LOBO #10 Signed signed · warehouse sale at skottieyoung.com (Stupid Fresh Mess): price changed from $60.00 to $18.00.",
+      "source_url": "https://skottieyoung.com/products/lobo-10-signed"
+    },
     {
       "id": "act-2026-12-26T14:09:12-06:00-339984",
       "detected_at": "2026-12-26T14:09:12-06:00",
